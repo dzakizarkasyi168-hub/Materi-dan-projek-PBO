@@ -1,28 +1,46 @@
 # 📚 Pertemuan 12 – Standard Template Library (Java Collection)
 
-📖 **Deskripsi**  
-Pertemuan 12 membahas Standard Template Library (Java Collection), yaitu penggunaan struktur data untuk menyimpan dan mengelola kumpulan objek dalam bahasa pemrograman Java.
+## 📖 Deskripsi
+Pertemuan 12 membahas Standard Template Library (Java Collection), yaitu kumpulan struktur data yang disediakan Java untuk menyimpan, mengatur, dan mengelola sekumpulan objek secara lebih mudah dan efisien.
 
-### 🎯 Materi yang Dipelajari
-- 📌 Pengenalan Java Collection.
-- 📋 Penggunaan ArrayList dan LinkedList.
-- 🔄 Memahami List dan Set.
-- ➕ Operasi menambah, menghapus, mencari, dan menghitung data.
-- 🌳 Mengenal HashSet, TreeSet, dan LinkedHashSet.
-- 📖 Penggunaan Java API.
+## 🎯 Materi yang Dipelajari
 
-### 💻 Praktikum dan Quiz
-1. 🐱 **Quiz 1 – Inheritance Hewan**  
-   Implementasi konsep Inheritance menggunakan class Hewan, Kucing, dan Anjing.
+### 1. 📦 Java Collection
+Java Collection merupakan fitur Java yang digunakan untuk menyimpan dan mengelola kumpulan data atau objek. Collection menyediakan berbagai operasi seperti menambah, menghapus, mencari, dan menghitung jumlah elemen.
 
-2. 🚗 **Quiz 2 – Inheritance Kendaraan**  
-   Implementasi konsep Inheritance menggunakan class Kendaraan, Motor, Mobil, dan Bus.
+### 2. 📋 ArrayList
+ArrayList adalah struktur data yang dapat menyimpan banyak elemen dengan ukuran yang bisa bertambah atau berkurang secara otomatis. Setiap elemen memiliki indeks yang dimulai dari 0.
 
-### 📂 Isi Folder
+### 3. 🔗 LinkedList
+LinkedList merupakan struktur data yang menyimpan elemen dalam bentuk hubungan antar-node. Struktur ini memudahkan proses penambahan dan penghapusan elemen.
+
+### 4. 📝 List
+List adalah jenis Collection yang menyimpan elemen secara berurutan sesuai urutan penambahannya. List dapat menyimpan data duplikat dan setiap elemennya dapat diakses menggunakan indeks.
+
+### 5. 🔍 Set
+Set merupakan jenis Collection yang hanya menyimpan elemen unik atau tidak memiliki data duplikat. Berbeda dengan List, Set tidak menggunakan indeks untuk mengakses elemen.
+
+### 6. 🌳 HashSet, TreeSet, dan LinkedHashSet
+- **HashSet:** Menyimpan elemen unik tanpa menjamin urutan tertentu.
+- **TreeSet:** Menyimpan elemen unik secara terurut.
+- **LinkedHashSet:** Menyimpan elemen unik berdasarkan urutan penambahannya.
+
+### 7. 📖 Java API
+Java API merupakan kumpulan library, class, dan method bawaan Java yang dapat digunakan programmer untuk mempermudah pembuatan program tanpa harus membuat semua fungsi dari awal.
+
+## 💻 Praktikum dan Quiz
+
+### 🐱 Quiz 1 – Inheritance Hewan
+Menerapkan konsep Inheritance dengan menggunakan class Hewan sebagai parent class serta Kucing dan Anjing sebagai child class. Program menunjukkan bagaimana class turunan dapat menggunakan method dari class induknya.
+
+### 🚗 Quiz 2 – Inheritance Kendaraan
+Menerapkan konsep Inheritance dengan class Kendaraan sebagai parent class serta Motor, Mobil, dan Bus sebagai child class. Setiap class turunan memiliki karakteristik dan perilaku masing-masing.
+
+## 📂 Isi Folder
 - 📁 `quiz_1/` – Program Inheritance Hewan.
 - 📁 `quiz_2/` – Program Inheritance Kendaraan.
 - 📄 Laporan Quiz 12.
 - 📕 Materi Week 12 (PDF).
 
-### 🏆 Tujuan Pembelajaran
-Memahami Java Collection dan mampu menerapkan konsep pemrograman berorientasi objek dalam program Java.
+## 🏆 Tujuan Pembelajaran
+Memahami penggunaan Java Collection untuk mengelola data serta mampu menerapkan konsep Inheritance dalam pembuatan program menggunakan bahasa Java.
